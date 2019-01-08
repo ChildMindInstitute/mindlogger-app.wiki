@@ -21,7 +21,7 @@ See [:books: README](https://github.com/ChildMindInstitute/mindlogger-app/blob/m
     - integer increment/decrement for each cell
 - Optional presentation mechanics for each activity
   - Options for ANY individual screen:
-    - audio play 
+    - audio play
       - starts when enter screen
       - starts when timer begins, if timer set
       - audio play button
@@ -42,7 +42,7 @@ See [:books: README](https://github.com/ChildMindInstitute/mindlogger-app/blob/m
     - variables (eg, target1, target2)
     - movement data capture
     - drag & drop to sort text/images
-  - Table survey: radio button / checkbox table
+  - Table survey: radio button / checkbox table, ie [[/images/which-christmas-decorations-do-you-prefer.png|5 Which Christmas decorations do you prefer?]]
 - Games
 - Optional presentation mechanics for each activity
   - Options for ANY individual screen:
