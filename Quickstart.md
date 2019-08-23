@@ -12,11 +12,11 @@ If you want to try our the features of MindLogger yourself, you need to do the f
 ![](https://drive.google.com/uc?id=1XDud_oG6ET0uLESnXbtBEW2hBXRGRZMi)
 
 3. Go to the admin page: https://admin.mindlogger.org
-* choose the "MindLogger" database, click next
-* log in with your username & password, click next
+* choose the "MindLogger" database, click Continue
+* log in with your username & password, click Continue
 * click on the "MindLogger Demo" quick link and click "Add"
 * wait for the applet to load, then click it
-* click "next" twice, and ensure that you are a user on the demo applet.
+* click "Continue" twice, and ensure that you are a user on the demo applet.
 * invite anyone else that you want to try the applet
 
 ![](https://drive.google.com/uc?id=1p-LGPvDAm6FD6-yGq7PZtAa2U1WgK7tt)
