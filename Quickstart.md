@@ -1,6 +1,7 @@
 # Quickstart
 
-We have 2 quickstart instructions. One is to see the features of MindLogger yourself. 
+Here is a quick set of instruction to try MindLogger on your phone.
+
 
 ## Demo
 If you want to try our the features of MindLogger yourself, you need to do the following:
