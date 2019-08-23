@@ -1,4 +1,3 @@
-# Quickstart
 
 Here is a quick set of instruction to try MindLogger on your phone.
 
