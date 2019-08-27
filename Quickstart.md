@@ -5,7 +5,7 @@ Here is a quick set of instruction to try MindLogger on your phone.
 ## Demo
 If you want to try our the features of MindLogger yourself, you need to do the following:
 
-1. Download MindLogger on your phone for [iOS](https://testflight.apple.com/join/XbOijcEc) or [Android](https://play.google.com/apps/testing/lab.childmindinstitute.data) **note**: Android doesn't work yet :(
+1. Download MindLogger on your phone for [iOS](https://testflight.apple.com/join/XbOijcEc) or [Android](https://play.google.com/apps/testing/lab.childmindinstitute.data)
 
 2. Create an account on the app
 
