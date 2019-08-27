@@ -1,5 +1,5 @@
 
-Here is a quick set of instruction to try MindLogger on your phone.
+Here is a quick set of instructions to try MindLogger on your phone.
 
 
 ## Demo
