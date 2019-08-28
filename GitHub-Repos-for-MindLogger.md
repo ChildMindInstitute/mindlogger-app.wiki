@@ -37,6 +37,11 @@ MindLogger is a really large project, so we've split its parts into different re
   * dev database is hosted on https://dev.mindlogger.org
   * prod database is hosted on https://api.mindlogger.org
 
+## Bug report
+
+* https://github.com/ChildMindInstitute/MindLogger-bug-reports
+  * this is a repo where we keep track of bugs
+  * you can add a bug without a github account by going to:  https://gitreports.com/issue/shnizzedy/MindLogger-bug-reports
 
 ## Community maintained, related repos
 
