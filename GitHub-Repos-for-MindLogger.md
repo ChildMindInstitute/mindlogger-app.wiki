@@ -9,6 +9,10 @@ MindLogger is a really large project, so we've split its parts into different re
   * this is the code for the researcher focused "about" site
   * this site isn't meant for users of the app
   * hosted at https://childmindinstitute.github.io/mindlogger-website
+* https://github.com/ChildMindInstitute/MATTER-spec-docs/tree/master/active/MindLogger
+  * these are the spec-docs for all aspects of the MindLogger project.
+  * We use it to keep track of the features we will add in the near future
+
 
 ## Clients
 * https://github.com/ChildMindInstitute/mindlogger-app
