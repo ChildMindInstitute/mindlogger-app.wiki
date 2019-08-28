@@ -1,7 +1,7 @@
 MindLogger is a really large project, so we've split its parts into different repos.
 
 ## Stack architecture diagram
-[[/images/stack.png|stack]]
+[[[/images/stack.png|stack]]](https://github.com/ChildMindInstitute/mindlogger-app/wiki/images/stack.svg)
 
 ## Documentation repos
 * https://github.com/ChildMindInstitute/mindlogger-landing
