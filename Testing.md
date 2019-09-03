@@ -10,3 +10,4 @@ Make sure you have 2 mindlogger accounts, 1 will be the "manager" account and th
 - [ ] delete applets
 - [ ] log out, & log in again 
 - [ ] again invite your user account to an applet, but this time, decline the invitation
+- [ ] delete your user account on the mindlogger app
