@@ -1,7 +1,9 @@
 MindLogger is a really large project, so we've split its parts into different repos.
 
 ## Stack architecture diagram
-[[[/images/stack.png|stack]]](https://github.com/ChildMindInstitute/mindlogger-app/wiki/images/stack.svg)
+[[[/images/stack.png|stack]]](https://github.com/ChildMindInstitute/mindlogger-app/wiki/images/stack.svg)<sup>[*](#vue-to-react)</sup>
+
+<sup name="vue-to-react">*</sup> Our current web app is in Vue, but its React-based replacement is in active development.
 
 ## Documentation repos
 * https://github.com/ChildMindInstitute/mindlogger-landing
